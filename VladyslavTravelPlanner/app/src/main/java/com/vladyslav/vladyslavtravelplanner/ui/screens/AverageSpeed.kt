@@ -78,7 +78,8 @@ fun AverageSpeed(onSpeedChange: (Float) -> Unit) {
         )
         Spacer(modifier = Modifier.width(8.dp))
 
-        Text(text = sliderValue.value.toInt().toString())
+        Text(text = sliderValue.value.toInt().toString(),
+            color = Color.Black)
 
     }
 }

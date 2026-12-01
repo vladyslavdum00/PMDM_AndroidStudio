@@ -12,6 +12,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.vladyslav.prueba.ui.Content
+import com.vladyslav.prueba.ui.myScaffold
 import com.vladyslav.prueba.ui.theme.PruebaTheme
 
 class MainActivity : ComponentActivity() {
@@ -20,15 +21,19 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             PruebaTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Content(
-
-                        modifier = Modifier.padding(innerPadding)
-                    )
+//                //Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+//                    Content(
+//
+//                        modifier = Modifier.padding(innerPadding)
+//                    )
+                myScaffold{
+                    Text(text = "Artemka huy")
+                }
+                }
                 }
             }
         }
-    }
-}
+
+
 
 
